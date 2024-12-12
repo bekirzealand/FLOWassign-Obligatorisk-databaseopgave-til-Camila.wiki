@@ -1,3 +1,7 @@
+
+
+
+
 CREATE DATABASE JumpForFun;
 
 CREATE TABLE "Member" (
@@ -115,5 +119,5 @@ GO
 INSERT INTO Center (Center_Name, City)
 VALUES ('Holbækvej 7', 'Roskilde');
 
-INSERT INTO "Member" (Mobile_Number, Email, First_Name, Last_Name, Birthdate, Adress, City, Postal_Code, Creation_Date, Preffered_Center, Subscription_ID)
+INSERT INTO "Member" (Mobile_Number, Email, First_Name, Last_Name, Birthdate, Adress, City, Postal_Code, Creation_Date, Preffered_Center, Subscription_ID),
 VALUES ('53357244', 'ebu_aktas@hotmail.com', 'Ebu Bekir', 'Aktas', '2003-20-10', 'Marengovej 11', 'København S', '2300', GETDATE(), 1, 1);
